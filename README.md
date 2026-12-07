@@ -4,7 +4,8 @@ A community discussion platform built with Next.js, React, TypeScript, Tailwind 
 
 ## Live App
 
-The live deployment URL is not available in the repository metadata yet. Once the app is deployed, add the URL here:
+https://community-forum-real-gcu4.bolt.host/
+
 
 **Live App:** [Open Project1](https://github.com/Sakshi-2006/project1)
 
